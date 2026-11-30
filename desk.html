@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>the desk — november, kept</title>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/pages.css">
+<style>
+#todoTag{font-family:var(--hand);font-size:24px;padding:6px 10px 2px;border:2px solid var(--wine);border-radius:8px;background:var(--paper);color:var(--wine)}
+.desk-hero{padding:130px clamp(20px,6vw,90px) 30px;position:relative}
+.desk-hero .num{font-family:var(--script);font-size:clamp(110px,15vw,230px);line-height:.72;color:var(--cream);text-shadow:4px 5px 0 var(--wine),9px 10px 0 rgba(0,0,0,.35)}
+.desk-hero p{font-size:28px;color:var(--paper);max-width:44ch;margin-top:10px}
+.desk-hero .kicker{font-family:var(--mono);font-size:12px;letter-spacing:.32em;text-transform:uppercase;display:inline-block;background:var(--cream);color:var(--wine);padding:6px 14px;transform:rotate(-2deg);box-shadow:3px 3px 0 var(--ink);margin-bottom:14px}
+.desk-sticker{position:absolute;right:clamp(20px,8vw,120px);top:140px;transform:rotate(8deg);transition:transform .5s cubic-bezier(.2,1.6,.4,1)}
+.desk-sticker:hover{transform:rotate(-4deg) scale(1.08)}
+@media (max-width:760px){.desk-sticker{display:none}}
+</style>
+</head>
+<body data-enter="the desk">
+
+<nav id="nav">
+  <a href="index.html" class="logo" data-go="november" data-label="the cover">Nov.</a>
+  <div class="nav-links">
+    <a href="index.html#weeks" data-go="the folders" data-label="all folders">weeks</a>
+    <a href="desk.html" class="here" data-go="the desk" data-label="you're here">reflection</a>
+    <a href="index.html#numbers" data-go="the receipt" data-label="the receipt">in numbers</a>
+  </div>
+</nav>
+
+<main class="stars-bg grain" style="position:relative">
+  <header class="desk-hero">
+    <span class="kicker">the desk · nov → dec</span>
+    <div class="num">the desk</div>
+    <p>Four drawers: one for looking back, three for looking forward. Pull one open.</p>
+    <div class="desk-sticker ransom" aria-hidden="true"><b>D</b><b>E</b><b>C</b><b>!</b></div>
+  </header>
+
+  <section class="desk">
+    <div class="drawers" role="tablist">
+      <button class="t-ref" data-p="reflection" role="tab" data-label="look back"><small>01</small>monthly reflection</button>
+      <button class="t-goal" data-p="goals" role="tab" data-label="aim"><small>02</small>december goals</button>
+      <button class="t-cal" data-p="calendar" role="tab" data-label="plan"><small>03</small>december calendar</button>
+      <button class="t-todo" data-p="todo" role="tab" data-label="tick tick"><small>04</small>upcoming to-do</button>
+    </div>
+
+    <div class="panel-wrap">
+      <!-- reflection -->
+      <article class="panel t-ref" id="reflection" role="tabpanel">
+        <div class="ref-grid">
+          <div>
+            <h2>looking back<small>november, in three words</small></h2>
+            <div class="three-words"><b style="--r:-3deg">alive</b><b style="--r:2deg">brave</b><b style="--r:-1deg">held</b></div>
+            <p class="lede">November turned out surprisingly good, which is not what I expected. I explored couple new stuff such as baking dimsum, bagel, wall climbing(bouldering as well lolll), and many many more. Can't believe nov went by in a blink, halloween still feels like yesterday lmao. Anyways, had lots of fun this month, keep it up Dec!!!!</p>
+            <div class="kv">
+              <div><h4>keeping</h4>
+                <ul>
+                  <li>saying yes to plans</li>
+                  <li>cardio everyweek</li>
+                  <li>stopping for sunsets</li>
+                  <li>taking the photo anyway</li>
+                </ul>
+              </div>
+              <div>
+                <h4>letting go</h4>
+                <ul>
+                  <li>drinking energy drink everyday</li>
+                  <li>drinking thrice a week</li>
+                  <li>waiting to feel "ready"</li>
+                  <li>doubting myself</li>
+                  <li>overthinking</li>
+                </ul>
+              </div>
+            </div>
+            <h4 style="font-family:var(--mono);font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--wine);margin-top:34px;font-weight:400">what november taught me</h4>
+            <ol class="lessons">
+              <li>Being a little scared usually means it's worth doing.</li>
+              <li>Serendipity</li>
+              <li>The unplanned nights are the ones you remember.</li>
+              <li>Remember how far you've come, its a long long way, dun give up</li>
+              <li>better late than never, you're good to rest on the way</li>
+            </ol>
+          </div>
+          <div class="ref-photos" id="refPhotos"></div>
+        </div>
+      </article>
+
+      <!-- goals -->
+      <article class="panel t-goal" id="goals" role="tabpanel">
+        <h2>december goals<small>tap a card when you've done it</small></h2>
+        <p class="lede">Gentle goals, not a punishment list. Just enough to make december feel on purpose.</p>
+        <div class="goals" id="goalList"></div>
+        <div class="goal-progress"><span id="gTxt"></span><div class="bar"><i id="gBar"></i></div></div>
+      </article>
+
+      <!-- calendar -->
+      <article class="panel t-cal" id="calendar" role="tabpanel">
+        <div class="cal-head">
+          <h2>december<small>2026 · tap a day to add a plan</small></h2>
+          <div style="font-size:24px;display:flex;gap:16px;flex-wrap:wrap"><span><span class="ev" style="background:var(--cherry);padding:2px 8px 0;border-radius:3px">school & holidays</span></span><span><span class="ev" style="background:var(--gold);color:var(--ink);padding:2px 8px 0;border-radius:3px">my plans</span></span></div>
+        </div>
+        <div class="cal-grid" id="calGrid"></div>
+        <form class="cal-side" id="calForm">
+          <div class="info" id="calInfo"></div>
+          <div class="field"><input id="calInput" placeholder="add a plan…" maxlength="28" aria-label="Plan for selected day"><button type="submit" data-label="pin it">save</button></div>
+        </form>
+      </article>
+
+      <!-- todo -->
+      <article class="panel t-todo" id="todo" role="tabpanel">
+        <h2>to-do<small>the little things before break</small></h2>
+        <div class="todo-paper">
+          <form class="field" id="todoForm">
+            <input id="todoInput" placeholder="something to do…" maxlength="60" aria-label="New to-do">
+            <select id="todoTag" aria-label="Tag"><option>health</option><option>growth</option><option>friends</option><option>joy</option><option>home</option><option>love</option></select>
+            <button type="submit" data-label="add it">add</button>
+          </form>
+          <ul class="todo-list" id="todoList"></ul>
+          <div class="todo-meta"><span id="todoLeft"></span>
+            <div class="filters"><button class="on" data-f="all">all</button><button data-f="open">open</button><button data-f="done">done</button></div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer class="plaid-bg grain">
+  <div class="big"><span>see you,</span> <span>December</span></div>
+  <p>your ticks, plans and goals are saved in this browser.</p>
+  <a href="index.html" class="totop" data-go="november" data-label="home">back to the cover ↑</a>
+  <div class="fine"><span>november, kept — the desk</span><span>not for sale, just for us</span><span>vol. 11 / 12</span></div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/common.js"></script>
+<script src="js/desk.js"></script>
+</body>
+</html>

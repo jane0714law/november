@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>week 3 — november, kept</title>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body data-week="3" data-enter="week 3">
+
+<nav id="nav">
+  <a href="index.html" class="logo" data-go="november" data-label="the cover">Nov.</a>
+  <div class="nav-links">
+    <a href="index.html#weeks" data-go="the folders" class="here" data-label="all folders">weeks</a>
+    <a href="desk.html" data-go="the desk" data-label="look back">reflection</a>
+    <a href="index.html#numbers" data-go="the receipt" data-label="the receipt">in numbers</a>
+  </div>
+</nav>
+
+<header class="page-hero stars-bg grain" id="hero"></header>
+
+<div class="tabbar" aria-label="Sections">
+  <a href="#gallery" data-label="every picture">gallery</a>
+  <a href="#mood" data-label="how it felt">mood</a>
+  <a href="#food" data-label="what I ate">food</a>
+  <a href="#top" data-label="the ten">top ten</a>
+</div>
+
+<section class="sec dots-bg" id="gallery">
+  <div class="sec-title reveal">
+    <h2>the gallery<small>every picture from the roll, tap any to flip through</small></h2>
+    <div class="chip-row">
+      <button class="chip-btn on" data-mode="grid" data-label="tidy">neat</button>
+      <button class="chip-btn" data-mode="table" data-label="chaos">messy table</button>
+      <button class="chip-btn" id="shuffle" data-label="shake it">shuffle ✦</button>
+    </div>
+  </div>
+  <div id="galleryBody"></div>
+</section>
+
+<section class="sec plaid-bg grain" id="mood">
+  <div class="sec-title reveal"><h2>how it felt<small>the diary entry and a bead for every day</small></h2></div>
+  <div class="mood-wrap" id="moodBody"></div>
+</section>
+
+<section class="sec stars-bg grain" id="food">
+  <div class="sec-title reveal"><h2>food of the week<small>what fed the body and the soul</small></h2></div>
+  <div id="foodBody"></div>
+</section>
+
+<section class="sec dots-bg" id="top">
+  <div class="sec-title reveal"><h2>top ten<small>the best moments, counted down</small></h2></div>
+  <ol class="top-list" id="topBody"></ol>
+</section>
+
+<div class="next-row plaid-bg grain" id="nextRow"></div>
+
+<footer class="stars-bg grain">
+  <div class="big"><span>keep the</span> <span>colour on</span></div>
+  <a href="#top-of" class="totop" data-label="whee" onclick="event.preventDefault();scrollTo({top:0,behavior:'smooth'})">back to the top ↑</a>
+  <div class="fine"><span>november, kept — week 3</span><span>not for sale, just for us</span><span>vol. 11 / 12</span></div>
+</footer>
+
+<div class="floater polaroid" id="floater"><img alt=""></div>
+
+<script src="js/data.js"></script>
+<script src="js/common.js"></script>
+<script src="js/week.js"></script>
+</body>
+</html>

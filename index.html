@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>november, kept — a monthly recap</title>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body data-enter="november">
+
+<nav id="nav">
+  <a href="#top" class="logo" data-label="back to top">Nov.</a>
+  <div class="nav-links">
+    <a href="#weeks" data-label="4 folders">weeks</a>
+    <a href="desk.html" data-go="the desk" data-label="look back">reflection</a>
+    <a href="#numbers" data-label="the receipt">in numbers</a>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="top">
+  <div class="p1 plaid-bg grain"><div class="lace"></div></div>
+  <div class="p2 dots-bg"></div>
+  <div class="p3 stars-bg grain"></div>
+
+  <div class="hero-inner">
+    <div class="eyebrow">a recap, a journal, a scrapbook — vol. 11</div>
+    <h1 class="title" id="title" aria-label="November"></h1>
+    <div class="subtitle">every <em>colourful</em>, ordinary, wonderful day of it</div>
+    <a href="#intro" class="scroll-cue" data-label="let's go">open it up<span>↓</span></a>
+  </div>
+
+  <!-- stickers (parallax depth in data-d) -->
+  <div class="sticker" data-d="22" style="left:2.5%;top:15%;--hr:-8deg">
+    <div class="heart">
+      <svg viewBox="0 0 170 156">
+        <defs><pattern id="lc" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="2.2" fill="#e9d9bb"/></pattern></defs>
+        <path d="M85 150C40 118 4 88 4 48 4 22 24 4 48 4c16 0 30 9 37 22C92 13 106 4 122 4c24 0 44 18 44 44 0 40-36 70-81 102z" fill="#f7efe0" stroke="#d8c39b" stroke-width="3" stroke-dasharray="2 5" stroke-linecap="round"/>
+        <path d="M85 132C48 106 22 82 22 50 22 32 35 20 51 20c14 0 26 9 34 24 8-15 20-24 34-24 16 0 29 12 29 30 0 32-26 56-63 82z" fill="#efe1c6"/>
+        <text x="85" y="62" text-anchor="middle" font-family="Italianno" font-size="30" fill="#7a1418">you were</text>
+        <text x="85" y="92" text-anchor="middle" font-family="Italianno" font-size="38" fill="#7a1418">here</text>
+      </svg>
+    </div>
+  </div>
+
+  <div class="sticker" data-d="34" style="left:7%;top:58%;--hr:20deg"><div class="disco"></div></div>
+
+  <div class="sticker hide-sm" data-d="14" style="left:15%;top:9%;width:170px;--hr:-4deg">
+    <div class="polaroid" style="height:240px;transform:rotate(-7deg)" data-photo="img/w2-06.jpg" data-cap="leaf-peeping, nov 10">
+      <div class="tape"></div>
+      <img src="img/w4-04.jpg" alt="Selfie under autumn leaves" style="height:186px">
+      <div class="cap">💌</div>
+    </div>
+  </div>
+
+  <div class="sticker hide-sm" data-d="26" style="left:17%;bottom:4%;width:160px;--hr:5deg">
+    <div class="polaroid" style="height:226px;transform:rotate(5deg)" data-photo="img/w1-06.jpg" data-cap="11pm, still out">
+      <div class="tape"></div>
+      <img src="img/w4-16.jpg" alt="Two friends at night" style="height:172px">
+      <div class="cap">christmas smell</div>
+    </div>
+  </div>
+
+  <div class="sticker" data-d="18" style="right:6%;top:13%;--hr:0deg">
+    <div class="ransom"><b>2</b><b>0</b><b>2</b><b>6</b></div>
+  </div>
+
+  <div class="sticker hide-sm" data-d="30" style="right:24%;top:16%;width:160px;--hr:-6deg">
+    <div class="polaroid" style="height:214px;transform:rotate(8deg)" data-photo="img/w2-07.jpg" data-cap="the clock tower at 5pm">
+      <div class="tape"></div>
+      <img src="img/w2-07.jpg" alt="Clock tower at sunset" style="height:162px">
+      <div class="cap">5pm pink</div>
+    </div>
+  </div>
+
+  <div class="sticker hide-sm" data-d="20" style="right:15%;bottom:12%;width:200px;--hr:-5deg">
+    <div class="polaroid" style="height:262px;transform:rotate(-4deg)" data-photo="img/w4-08.jpg" data-cap="whipped cream moustache">
+      <div class="tape"></div>
+      <img src="img/w4-08.jpg" alt="Sipping hot cocoa" style="height:206px">
+      <div class="cap">cocoa season</div>
+    </div>
+  </div>
+
+  <div class="sticker" data-d="40" style="right:3%;top:44%;--hr:0deg"><div class="btns"><div class="btn-sew r"></div><div class="btn-sew w"></div><div class="btn-sew c"></div></div></div>
+
+  <div class="sticker hide-sm" data-d="16" style="right:33%;bottom:6%;--hr:-6deg">
+    <div class="envelope"><div class="flap"></div><div class="seal">♥</div></div>
+  </div>
+
+  <div class="sticker hide-sm" data-d="12" style="left:34%;top:13%;--hr:8deg">
+    <div class="torn" style="font-size:38px;transform:rotate(-5deg)">thankfulness > happiness <span style="font-family:var(--hand);color:var(--cherry)">↘</span></div>
+  </div>
+
+  <div class="sticker" data-d="28" style="left:40%;bottom:5%;--hr:-20deg">
+    <svg class="bow" viewBox="0 0 70 46"><defs><pattern id="gh" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#f7efe0"/><rect width="4" height="8" fill="#a3242a" opacity=".7"/><rect width="8" height="4" fill="#a3242a" opacity=".55"/></pattern></defs><path d="M35 23C24 8 6 2 4 12s10 20 31 11zM35 23C46 8 64 2 66 12S56 32 35 23z" fill="url(#gh)" stroke="#7a1418" stroke-width="1.5"/><path d="M33 24l-10 20 7-2 5 4zM37 24l10 20-7-2-5 4z" fill="url(#gh)" stroke="#7a1418" stroke-width="1.5"/><circle cx="35" cy="23" r="5" fill="#a3242a"/></svg>
+  </div>
+</header>
+
+<div class="ribbon" aria-hidden="true">
+  <div class="track">
+    <span>first chill <i>✦</i> climbing walls <i>✦</i> cough drops <i>✦</i> golden hour <i>✦</i> jenga towers <i>✦</i> pizza night <i>✦</i> little notes <i>✦</i> friendsgiving <i>✦</i> cocoa season <i>✦</i> golden trees <i>✦</i></span>
+    <span>first chill <i>✦</i> climbing walls <i>✦</i> cough drops <i>✦</i> golden hour <i>✦</i> jenga towers <i>✦</i> pizza night <i>✦</i> little notes <i>✦</i> friendsgiving <i>✦</i> cocoa season <i>✦</i> golden trees <i>✦</i></span>
+  </div>
+</div>
+
+<!-- ============ INTRO ============ -->
+<section class="intro stars-bg" id="intro">
+  <div class="reveal">
+    <h2>thirty days of<br><em>being alive</em> loudly</h2>
+    <p>My first e-journal</p>
+  </div>
+  <div class="letter reveal">
+    <div class="clip"></div>
+    dear future me —<br>
+    remember how brave you were in this month, you allowed your journey to have more possibility, embrace to the challenges, talking to strangers, trying new things that you never thought before, asking help from people is never an embarassment to you now! always believe in yourselves, you would never know how great you are. <br>
+    <div class="sig">— me, nov '26</div>
+  </div>
+</section>
+
+<!-- ============ FOLDERS ============ -->
+<section class="folders-sec dots-bg" id="weeks">
+  <div class="sec-head reveal">
+    <h2>the folders<small>drag, scroll or click the arrows, then tap one to open it</small></h2>
+    <div class="controls">
+      <button class="arrow" id="prev" aria-label="Previous folder" data-label="back">←</button>
+      <div class="progress"><i id="prog"></i></div>
+      <button class="arrow" id="next" aria-label="Next folder" data-label="next">→</button>
+    </div>
+  </div>
+
+  <div class="rail" id="rail"></div>
+</section>
+
+<!-- ============ NUMBERS ============ -->
+<section class="numbers stars-bg" id="numbers">
+  <div class="reveal">
+    <h2>by the numbers<small>an honest receipt for the month</small></h2>
+    <p>Counted roughly, on the bus, with a little rounding up for drama. Nothing here is a flex. It's proof that small things add up.</p>
+  </div>
+  <div class="receipt reveal" data-label="itemised ♡">
+    <h4>NOVEMBER</h4>
+    <div class="meta">order #11 for: me &amp; my people<br>mon, nov 30, 2026</div>
+    <div class="row"><span>photos taken</span><b>900</b></div>
+    <div class="row"><span>workouts</span><b>17</b></div>
+    <div class="row"><span>cough drops</span><b>20</b></div>
+    <div class="row"><span>hot drinks</span><b>13</b></div>
+    <div class="row"><span>energy drinks</span><b>18</b></div>
+    <div class="row"><span>hot pot</span><b>1</b></div>
+    <div class="row"><span>assignments due</span><b>5</b></div>
+    <div class="row"><span>all-nighters</span><b>2</b></div>
+    <div class="row"><span>sunsets watched</span><b>4</b></div>
+    <div class="row"><span>flights home</span><b>0</b></div>
+    <div class="tot"><span>happiness</span><span>unlimited</span></div>
+    <div class="tot"><span>sadness</span><span>0.00</span></div>
+    <div class="bar"></div>
+    <div class="thx">thank you for living it!</div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="plaid-bg grain">
+  <div class="big"><span>see you,</span> <span>December</span></div>
+  <p>made at 2am with glue sticks, a camera roll and a lot of love.</p>
+  <a href="#top" class="totop" data-label="whee">back to the top ↑</a>
+  <div class="fine"><span>november, kept — a personal journal</span><span>not for sale, just for us</span><span>vol. 11 / 12</span></div>
+</footer>
+
+<!-- overlays -->
+<div class="drawer" id="drawer" aria-hidden="true"><div class="scrim" data-close></div><div class="sheet" id="sheet" role="dialog" aria-modal="true"></div></div>
+
+<script src="js/data.js"></script>
+<script src="js/common.js"></script>
+<script>
+{
+const {$,$$,esc,open,go}=window.UI;
+const W=window.JOURNAL.weeks;
+const deco=[
+  {sticker:'<div class="btn-sew c" style="width:48px;height:48px"></div>',stickPos:'right:18px;bottom:96px'},
+  {sticker:'<span style="font-size:44px;color:#f2e6cf">✦</span>',stickPos:'right:22px;bottom:92px'},
+  {sticker:'<div class="disco" style="width:56px;height:56px"></div>',stickPos:'right:18px;bottom:90px'},
+  {sticker:'<svg width="56" height="40" viewBox="0 0 70 46"><path d="M35 23C24 8 6 2 4 12s10 20 31 11zM35 23C46 8 64 2 66 12S56 32 35 23z" fill="#a3242a"/><circle cx="35" cy="23" r="5" fill="#f2e6cf"/></svg>',stickPos:'right:18px;bottom:96px'},
+];
+const weeks=W.map((w,i)=>({...w,...deco[i],wk:'week 0'+w.n,all:w.photos}));
+const reflect={v:'v5',wk:'the desk',dates:'nov → dec',title:'reflection & what\u2019s next',mood:['looking back','looking forward'],
+   peek:['w3-05','w4-02','w2-06'],sticker:'<span style="font-size:40px">☾</span>',stickPos:'right:22px;bottom:92px'};
+const weekTabs=[['gallery','every picture','tap through the whole roll','gallery'],['mood','how it felt','the weekly emotional entry','mood'],['food','food of the week','what fed the soul','food'],['top ten','best moments','the ten that made it','top']];
+const deskTabs=[['look back','monthly reflection','what november taught me','reflection'],['aim','december goals','december, on purpose','goals'],['plan','december calendar','the dates that matter','calendar'],['to do','upcoming to-dos','tick, tick, tick','todo']];
+
+const t=$('#title');'November'.split('').forEach(ch=>{const s=document.createElement('span');s.textContent=ch;t.appendChild(s)});
+
+const rail=$('#rail');
+function folderHTML(f,isDesk){
+  const photos=f.peek.map(p=>`<div class="polaroid"><img src="img/${p}.jpg" alt="" loading="lazy" draggable="false"></div>`).join('');
+  const n=isDesk?'4 drawers':`${f.all.length+(f.video?1:0)} moments`;
+  return `<div class="f-back"><div class="f-tab">${isDesk?'✦ the desk':f.wk.replace('week ','wk ')+' · '+f.dates}</div></div>
+    <div class="f-photos">${photos}</div>
+    <div class="f-front"><span class="count">${n}</span>
+      <div class="wk">${f.wk} — ${f.dates}</div><h3>${esc(f.title)}</h3>
+      <div class="mood">mood: ${f.mood.map(m=>`<b>${esc(m)}</b>`).join('')}</div>
+      <div class="open"><span>open folder</span><span>→</span></div></div>
+    <div class="f-stick" style="${f.stickPos}">${f.sticker}</div>`;
+}
+let moved=false;
+[...weeks,reflect].forEach((f,i)=>{
+  const el=document.createElement('article');const isDesk=i===weeks.length;
+  el.className='folder '+f.v;el.tabIndex=0;el.dataset.label=isDesk?'open the desk':'open '+f.wk;
+  el.innerHTML=folderHTML(f,isDesk);
+  el.addEventListener('click',()=>{if(!moved)openDrawer(f,isDesk)});
+  el.addEventListener('keydown',e=>{if(e.key==='Enter')openDrawer(f,isDesk)});
+  rail.appendChild(el);
+});
+
+let down=false,startX=0,startScroll=0,vel=0,lastX=0,raf;
+rail.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;moved=false;startX=lastX=e.clientX;startScroll=rail.scrollLeft;cancelAnimationFrame(raf)});
+addEventListener('pointermove',e=>{if(!down)return;const dx=e.clientX-startX;if(Math.abs(dx)>6){moved=true;rail.classList.add('dragging')}vel=e.clientX-lastX;lastX=e.clientX;rail.scrollLeft=startScroll-dx});
+addEventListener('pointerup',()=>{if(!down)return;down=false;
+  const glide=()=>{vel*=.93;rail.scrollLeft-=vel;if(Math.abs(vel)>.4)raf=requestAnimationFrame(glide);else rail.classList.remove('dragging')};glide();setTimeout(()=>moved=false,40)});
+rail.addEventListener('wheel',e=>{if(Math.abs(e.deltaY)>Math.abs(e.deltaX)&&rail.scrollWidth>rail.clientWidth){
+  const atStart=rail.scrollLeft<=0&&e.deltaY<0,atEnd=rail.scrollLeft+rail.clientWidth>=rail.scrollWidth-2&&e.deltaY>0;
+  if(!atStart&&!atEnd){e.preventDefault();rail.scrollLeft+=e.deltaY}}},{passive:false});
+const step=()=>rail.querySelector('.folder').offsetWidth+40;
+$('#next').onclick=()=>rail.scrollBy({left:step(),behavior:'smooth'});
+$('#prev').onclick=()=>rail.scrollBy({left:-step(),behavior:'smooth'});
+const prog=$('#prog');const upd=()=>{const m=rail.scrollWidth-rail.clientWidth;prog.style.width=(20+80*(m?rail.scrollLeft/m:0))+'%'};
+rail.addEventListener('scroll',upd);upd();
+
+const drawer=$('#drawer'),sheet=$('#sheet');
+const styles={v1:['#e7d6b4','#1c0f0b'],v2:['#a3242a','#f2e6cf'],v3:['#6f533c','#f2e6cf'],v4:['#2e1813','#f2e6cf'],v5:['#24465c','#f2e6cf']};
+function openDrawer(f,isDesk){
+  const [c1,txt]=styles[f.v];
+  sheet.style.setProperty('--c1',c1);sheet.style.setProperty('--txt',txt);sheet.classList.toggle('dark',txt!=='#1c0f0b');
+  const items=isDesk?[]:f.all.map(p=>({src:p,cap:f.caps[p]||f.title}));
+  const strip=isDesk?'<div style="height:26px"></div>':`<div class="strip">${items.map((it,k)=>`<div class="polaroid" data-k="${k}" data-label="look closer"><img src="img/${it.src}.jpg" alt="" loading="lazy" style="height:100%"></div>`).join('')}</div>`;
+  const page=isDesk?'desk.html':`week-${f.n}.html`;
+  const tabs=(isDesk?deskTabs:weekTabs).map(([k,h,s,a])=>`<a class="tabchip" href="${page}#${a}" data-go="${esc(h)}" data-label="go in" style="text-decoration:none"><small>${k}</small><strong>${h}</strong><span>${s}</span></a>`).join('');
+  sheet.innerHTML=`<button class="close" data-close data-label="close">×</button>
+    <div class="wk">${f.wk} — ${f.dates}</div><h3>${esc(f.title)}</h3>
+    <p class="blurb">${isDesk?'Separate drawers for looking back and looking forward: what this month meant, what next month is for, and the dates and to-dos to get there.':esc(f.blurb)}</p>
+    ${strip}<div class="tabs">${tabs}</div>`;
+  $$('.strip .polaroid',sheet).forEach(p=>p.onclick=()=>open(items,+p.dataset.k));
+  drawer.classList.add('on');drawer.setAttribute('aria-hidden','false');
+}
+const closeDrawer=()=>{drawer.classList.remove('on');drawer.setAttribute('aria-hidden','true')};
+drawer.addEventListener('click',e=>{if(e.target.closest('[data-close]'))closeDrawer()});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#lbx').classList.contains('on'))closeDrawer()});
+
+$$('.hero [data-photo]').forEach(p=>{p.dataset.label='look closer';p.addEventListener('click',()=>open([{src:p.dataset.photo.replace('img/','').replace('.jpg',''),cap:p.dataset.cap}],0))});
+
+const stickers=$$('.hero .sticker');
+$('.hero').addEventListener('mousemove',e=>{const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;stickers.forEach(s=>{const d=+s.dataset.d;s.style.transform=`translate(${-x*d}px,${-y*d}px)`})});
+}
+</script>
+</body>
+</html>
